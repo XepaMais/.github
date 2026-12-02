@@ -29,7 +29,7 @@ O **Xepa+** é uma plataforma digital que conecta feirantes a consumidores inter
 
 O nome vem da **xepa**: a hora em que os feirantes baixam os preços para vender o que sobrou do dia. Somos estudantes que se uniram para dar um novo destino a esses alimentos, que ainda estão ótimos para o consumo.
 
-| 🥕 Menos desperdício | 💰 Menos perdas | 🛒 Mais acesso |
+| Menos desperdício | Menos perdas | Mais acesso |
 | :---: | :---: | :---: |
 | Novo destino para alimentos ainda próprios para consumo | Mais uma chance de venda para o feirante | Alimentos frescos com preços menores |
 
@@ -74,9 +74,9 @@ No fim das feiras livres, muitos feirantes ainda têm frutas, verduras e legumes
 
 | | Quem | O que acontece |
 | :---: | :--- | :--- |
-| **1** | 🧑‍🌾 **Feirante** | Perto do fim da feira, cadastra a xepa com foto, preço, quantidade e janela de retirada. |
-| **2** | 📍 **Xepa+** | Mostra as ofertas no catálogo e no mapa das feiras próximas. |
-| **3** | 🛍️ **Consumidor** | Escolhe, paga com Pix e retira na barraca com o código de retirada. |
+| **1** | **Feirante** | Perto do fim da feira, cadastra a xepa com foto, preço, quantidade e janela de retirada. |
+| **2** | **Xepa+** | Mostra as ofertas no catálogo e no mapa das feiras próximas. |
+| **3** | **Consumidor** | Escolhe, paga com Pix e retira na barraca com o código de retirada. |
 
 <br />
 
@@ -113,7 +113,7 @@ No fim das feiras livres, muitos feirantes ainda têm frutas, verduras e legumes
 <table>
   <tr>
     <td width="130" align="center"><img src="assets/marca/xepinha.jpg" width="110" alt="Xepinha, a assistente do Xepa+" /></td>
-    <td><b>Conheça a Xepinha 🍐</b><br />A assistente virtual do Xepa+. Ela tira dúvidas sobre pedidos, planos e o uso da plataforma e ajuda o feirante no dia a dia da banca, orientando o cadastro de xepas e a organização do financeiro.</td>
+    <td><b>Conheça a Xepinha</b><br />A assistente virtual do Xepa+. Ela tira dúvidas sobre pedidos, planos e o uso da plataforma e ajuda o feirante no dia a dia da banca, orientando o cadastro de xepas e a organização do financeiro.</td>
   </tr>
 </table>
 
@@ -121,9 +121,9 @@ No fim das feiras livres, muitos feirantes ainda têm frutas, verduras e legumes
 
 | Plano | Mensalidade | Comissão por venda |
 | :--- | :---: | :---: |
-| 🌱 **Semente** | Grátis | 15% |
-| 🌿 **Broto** | R$ 29,90 | 8% |
-| 🌾 **Colheita** | R$ 59,90 | 5% |
+| **Semente** | Grátis | 15% |
+| **Broto** | R$ 29,90 | 8% |
+| **Colheita** | R$ 59,90 | 5% |
 
 <br />
 
@@ -170,10 +170,10 @@ O Xepa+ contribui com três Objetivos de Desenvolvimento Sustentável da ONU:
 
 | Repositório | O que tem |
 | :--- | :--- |
-| 🖥️ [**frontend**](https://github.com/XepaMais/frontend) | Site em React |
-| ⚙️ [**backend**](https://github.com/XepaMais/backend) | API REST em Java com Spring Boot · [documentação Swagger](https://xepamais.com.br/api/docs) |
-| 🗄️ [**database**](https://github.com/XepaMais/database) | Scripts e dicionário de dados do MySQL |
-| 📚 [**documentacao**](https://github.com/XepaMais/documentacao) | Dossiê do projeto em Markdown, Word e PDF |
+| [**frontend**](https://github.com/XepaMais/frontend) | Site em React |
+| [**backend**](https://github.com/XepaMais/backend) | API REST em Java com Spring Boot · [documentação Swagger](https://xepamais.com.br/api/docs) |
+| [**database**](https://github.com/XepaMais/database) | Scripts e dicionário de dados do MySQL |
+| [**documentacao**](https://github.com/XepaMais/documentacao) | Dossiê do projeto em Markdown, Word e PDF |
 
 <br />
 
@@ -242,14 +242,14 @@ O Xepa+ contribui com três Objetivos de Desenvolvimento Sustentável da ONU:
 
 ## Agradecimentos
 
-Às nossas famílias, aos professores e orientadores e aos feirantes que abriram suas bancas para a gente, em especial Fabiane Carneiro e Aroaldo Sandes, cuja rotina inspirou o Xepa+. Este projeto também é de vocês. 💚
+Às nossas famílias, aos professores e orientadores e aos feirantes que abriram suas bancas para a gente, em especial Fabiane Carneiro e Aroaldo Sandes, cuja rotina inspirou o Xepa+. Este projeto também é de vocês.
 
 <br />
 
 <div align="center">
 
-📬 [xepamais8@gmail.com](mailto:xepamais8@gmail.com) · 🔗 [linktr.ee/xepa.mais](https://linktr.ee/xepa.mais)
+[xepamais8@gmail.com](mailto:xepamais8@gmail.com) · [linktr.ee/xepa.mais](https://linktr.ee/xepa.mais)
 
-<sub>Feito com 💚 pelo time Xepa+ · São Paulo</sub>
+<sub>Feito pelo time Xepa+ · São Paulo</sub>
 
 </div>
